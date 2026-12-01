@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8094:8094"
+    volumes:
+      - release-data:/app/var
+volumes:
+  release-data:
